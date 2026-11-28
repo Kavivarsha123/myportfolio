@@ -1,0 +1,290 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kavivarsha S K | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+
+    <header>
+        <nav class="navbar">
+
+            <h2 class="logo">KAVIVARSHA S K</h2>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+        </nav>
+    </header>
+
+
+    <!-- Home Section -->
+
+    <section id="home" class="home">
+
+        <div class="home-content">
+
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>Hello, I'm <span>Kavivarsha S K</span></h1>
+
+            <h3>Computer Science Engineering Student</h3>
+
+            <p>
+                Passionate about technology, programming
+                and creating innovative solutions.
+                Always curious to learn and explore new things.
+            </p>
+
+            <a href="#about" class="btn">Explore More</a>
+
+        </div>
+
+
+        <!-- Profile Photo -->
+
+        <div class="profile-circle">
+
+            <img src="profile.jpg.jpeg" alt="Kavivarsha S K">
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+
+    <section id="about" class="section">
+
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-card">
+
+            <p>
+                Hi! I'm <b>Kavivarsha S K</b>, a Computer Science
+                and Engineering student at Sri Krishna College
+                of Engineering and Technology.
+
+                I am interested in programming, web development
+                and learning new technologies.
+
+                I enjoy improving my technical knowledge,
+                developing projects and exploring creative
+                ideas through technology.
+
+                My goal is to become a skilled software
+                professional and continuously grow as a developer.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Skills Section -->
+
+    <section id="skills" class="section">
+
+        <h2 class="section-title">My Technical Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <h3>C++</h3>
+                <p>Programming</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Java</h3>
+                <p>Programming</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Python</h3>
+                <p>Programming</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>HTML</h3>
+                <p>Web Development</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>CSS</h3>
+                <p>Web Development</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>JavaScript</h3>
+                <p>Web Development</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Education Section -->
+
+    <section id="education" class="section">
+
+        <h2 class="section-title">My Qualifications</h2>
+
+        <div class="education-container">
+
+            <div class="education-card">
+                <h3>College</h3>
+                <p>Sri Krishna College of Engineering and Technology</p>
+            </div>
+
+            <div class="education-card">
+                <h3>Department</h3>
+                <p>Computer Science and Engineering</p>
+            </div>
+
+            <div class="education-card">
+                <h3>Degree</h3>
+                <p>B.E. Computer Science and Engineering</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Projects Section -->
+
+    <section id="projects" class="section">
+
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+
+                <h3>IoT Based Soil Moisture Sensor</h3>
+
+                <p>
+                    An IoT-based project using ESP32 and a soil
+                    moisture sensor to monitor soil moisture
+                    and control a water pump through the
+                    Blynk IoT application.
+                </p>
+
+                <span>ESP32 | IoT | Blynk</span>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <h3>Freelancer Hiring Platform</h3>
+
+                <p>
+                    A web-based platform designed to connect
+                    clients with freelancers, allowing users
+                    to post projects, submit proposals and
+                    manage freelance work.
+                </p>
+
+                <span>React | Java | Spring Boot | MySQL</span>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <h3>Personal Portfolio Website</h3>
+
+                <p>
+                    A responsive personal website showcasing
+                    my introduction, technical skills,
+                    educational background and projects.
+                </p>
+
+                <span>HTML | CSS | JavaScript</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact Section -->
+
+    <section id="contact" class="section">
+
+        <h2 class="section-title">Get In Touch</h2>
+
+        <p class="contact-text">
+            Have a project idea or want to connect?
+            Feel free to send me a message!
+        </p>
+
+        <form id="contactForm">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter your name"
+                required
+            >
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your email ID"
+                required
+            >
+
+            <textarea
+                id="message"
+                placeholder="Enter your message"
+                rows="5"
+                required
+            ></textarea>
+
+            <button type="submit" class="btn">
+                Send Message
+            </button>
+
+        </form>
+
+        <p id="formMessage"></p>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>© 2026 Kavivarsha S K | All Rights Reserved</p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
